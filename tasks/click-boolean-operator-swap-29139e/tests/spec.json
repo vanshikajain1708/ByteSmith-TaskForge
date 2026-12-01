@@ -1,0 +1,39 @@
+{
+  "task_id": "click-boolean-operator-swap-29139e",
+  "operator": "boolean_operator_swap",
+  "source_file": "src/click/shell_completion.py",
+  "source_line": 499,
+  "function": "_is_incomplete_option",
+  "original_line": "return last_option is not None and last_option in param.opts",
+  "mutated_line": "return last_option is not None or last_option in param.opts",
+  "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "difficulty": "medium",
+  "fail_to_pass": [
+    "tests/test_shell_completion.py::test_double_dash",
+    "tests/test_shell_completion.py::test_hidden"
+  ],
+  "reasons": {
+    "tests/test_shell_completion.py::test_double_dash": "AssertionError: ass...",
+    "tests/test_shell_completion.py::test_hidden": "AssertionError: assert [..."
+  },
+  "test_files": [
+    "test_shell_completion.py"
+  ],
+  "baseline_failures": [
+    "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+  ]
+}

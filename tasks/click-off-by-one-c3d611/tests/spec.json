@@ -1,0 +1,39 @@
+{
+  "task_id": "click-off-by-one-c3d611",
+  "operator": "off_by_one",
+  "source_file": "src/click/utils.py",
+  "source_line": 75,
+  "function": "make_default_short_help",
+  "original_line": "last_index = len(words) - 1",
+  "mutated_line": "last_index = len(words) + 1",
+  "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "difficulty": "medium",
+  "fail_to_pass": [
+    "tests/test_utils.py::test_make_default_short_help[-equal length, no dot]",
+    "tests/test_utils.py::test_make_default_short_help[no-wrap mark-equal length, no dot]"
+  ],
+  "reasons": {
+    "tests/test_utils.py::test_make_default_short_help[-equal length, no dot]": "",
+    "tests/test_utils.py::test_make_default_short_help[no-wrap mark-equal length, no dot]": ""
+  },
+  "test_files": [
+    "test_utils.py"
+  ],
+  "baseline_failures": [
+    "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+  ]
+}

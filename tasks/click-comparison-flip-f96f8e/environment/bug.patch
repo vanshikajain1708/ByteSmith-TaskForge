@@ -1,0 +1,11 @@
+--- a/src/click/parser.py
++++ b/src/click/parser.py
+@@ -281,7 +281,7 @@
+         #: after shifting all the unknown options into the resulting args.
+         self.ignore_unknown_options: bool = False
+ 
+-        if ctx is not None:
++        if ctx is None:
+             self.allow_interspersed_args = ctx.allow_interspersed_args
+             self.ignore_unknown_options = ctx.ignore_unknown_options
+ 

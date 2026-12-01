@@ -1,0 +1,29 @@
+schema_version = "1.0"
+
+[task]
+name = "bytesmith/click-boolean-operator-swap-29139e"
+description = "Fix a one-line regression (boolean_operator_swap) in pallets/click"
+
+[metadata]
+author_name = "ByteSmith"
+difficulty = "medium"
+category = "debugging"
+tags = ["python", "click", "debugging", "boolean_operator_swap"]
+operator = "boolean_operator_swap"
+source_file = "src/click/shell_completion.py"
+source_line = 499
+base_repo = "https://github.com/pallets/click.git"
+base_tag = "8.1.8"
+base_commit = "934813e4d421071a1b3db3973c02fe2721359a6e"
+
+[verifier]
+timeout_sec = 600.0
+
+[agent]
+timeout_sec = 1200.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240

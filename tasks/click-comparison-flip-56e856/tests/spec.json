@@ -1,0 +1,55 @@
+{
+  "task_id": "click-comparison-flip-56e856",
+  "operator": "comparison_flip",
+  "source_file": "src/click/shell_completion.py",
+  "source_line": 39,
+  "function": "shell_complete",
+  "original_line": "if comp_cls is None:",
+  "mutated_line": "if comp_cls is not None:",
+  "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "difficulty": "easy",
+  "fail_to_pass": [
+    "tests/test_shell_completion.py::test_context_settings",
+    "tests/test_shell_completion.py::test_full_complete[bash-env0-plain,a\\nplain,b\\n]",
+    "tests/test_shell_completion.py::test_full_complete[bash-env1-plain,b\\n]",
+    "tests/test_shell_completion.py::test_full_complete[fish-env4-plain,a\\nplain,b\\tbee\\n]",
+    "tests/test_shell_completion.py::test_full_complete[fish-env5-plain,b\\tbee\\n]",
+    "tests/test_shell_completion.py::test_full_complete[zsh-env2-plain\\na\\n_\\nplain\\nb\\nbee\\n]",
+    "tests/test_shell_completion.py::test_full_complete[zsh-env3-plain\\nb\\nbee\\n]",
+    "tests/test_shell_completion.py::test_full_source[bash]",
+    "tests/test_shell_completion.py::test_full_source[fish]",
+    "tests/test_shell_completion.py::test_full_source[zsh]"
+  ],
+  "reasons": {
+    "tests/test_shell_completion.py::test_context_settings": "AssertionError...",
+    "tests/test_shell_completion.py::test_full_complete[bash-env0-plain,a\\nplain,b\\n]": "",
+    "tests/test_shell_completion.py::test_full_complete[bash-env1-plain,b\\n]": "",
+    "tests/test_shell_completion.py::test_full_complete[fish-env4-plain,a\\nplain,b\\tbee\\n]": "",
+    "tests/test_shell_completion.py::test_full_complete[fish-env5-plain,b\\tbee\\n]": "",
+    "tests/test_shell_completion.py::test_full_complete[zsh-env2-plain\\na\\n_\\nplain\\nb\\nbee\\n]": "",
+    "tests/test_shell_completion.py::test_full_complete[zsh-env3-plain\\nb\\nbee\\n]": "",
+    "tests/test_shell_completion.py::test_full_source[bash]": "AssertionErro...",
+    "tests/test_shell_completion.py::test_full_source[fish]": "AssertionErro...",
+    "tests/test_shell_completion.py::test_full_source[zsh]": "AssertionError..."
+  },
+  "test_files": [
+    "test_shell_completion.py"
+  ],
+  "baseline_failures": [
+    "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+  ]
+}

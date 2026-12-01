@@ -1,0 +1,471 @@
+[
+  {
+    "task_id": "click-comparison-flip-f96f8e",
+    "operator": "comparison_flip",
+    "source_file": "src/click/parser.py",
+    "source_line": 284,
+    "function": "__init__",
+    "original_line": "if ctx is not None:",
+    "mutated_line": "if ctx is None:",
+    "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+    "difficulty": "easy",
+    "fail_to_pass": [
+      "tests/test_arguments.py::test_nested_subcommand_help",
+      "tests/test_arguments.py::test_subcommand_help",
+      "tests/test_chain.py::test_chaining_with_options",
+      "tests/test_commands.py::test_aliased_command_canonical_name",
+      "tests/test_commands.py::test_base_command",
+      "tests/test_commands.py::test_forwarded_params_consistency",
+      "tests/test_commands.py::test_unprocessed_options",
+      "tests/test_context.py::test_propagate_show_default_setting",
+      "tests/test_defaults.py::test_flag_default_map",
+      "tests/test_formatting.py::test_wrapping_long_command_name",
+      "tests/test_formatting.py::test_wrapping_long_options_strings",
+      "tests/test_options.py::test_show_envvar_auto_prefix_dash_in_command",
+      "tests/test_parser.py::test_parser_default_prefixes",
+      "tests/test_shell_completion.py::test_group_command_same_option"
+    ],
+    "reasons": {
+      "tests/test_arguments.py::test_nested_subcommand_help": "AssertionError:...",
+      "tests/test_arguments.py::test_subcommand_help": "AssertionError: assert...",
+      "tests/test_chain.py::test_chaining_with_options": "assert not SystemExi...",
+      "tests/test_commands.py::test_aliased_command_canonical_name": "Assertio...",
+      "tests/test_commands.py::test_base_command": "assert SystemExit(2) is None",
+      "tests/test_commands.py::test_forwarded_params_consistency": "assert not...",
+      "tests/test_commands.py::test_unprocessed_options": "assert not SystemEx...",
+      "tests/test_context.py::test_propagate_show_default_setting": "Assertion...",
+      "tests/test_defaults.py::test_flag_default_map": "AssertionError: assert...",
+      "tests/test_formatting.py::test_wrapping_long_command_name": "AssertionE...",
+      "tests/test_formatting.py::test_wrapping_long_options_strings": "Asserti...",
+      "tests/test_options.py::test_show_envvar_auto_prefix_dash_in_command": "...",
+      "tests/test_parser.py::test_parser_default_prefixes": "AttributeError: '...",
+      "tests/test_shell_completion.py::test_group_command_same_option": "Asser..."
+    },
+    "test_files": [
+      "test_arguments.py",
+      "test_chain.py",
+      "test_commands.py",
+      "test_context.py",
+      "test_defaults.py",
+      "test_formatting.py",
+      "test_options.py",
+      "test_parser.py",
+      "test_shell_completion.py"
+    ],
+    "baseline_failures": [
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+    ]
+  },
+  {
+    "task_id": "click-off-by-one-e6d455",
+    "operator": "off_by_one",
+    "source_file": "src/click/formatting.py",
+    "source_line": 242,
+    "function": "write_dl",
+    "original_line": "text_width = max(self.width - first_col - 2, 10)",
+    "mutated_line": "text_width = max(self.width - first_col + 2, 10)",
+    "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+    "difficulty": "hard",
+    "fail_to_pass": [
+      "tests/test_options.py::test_option_help_preserve_paragraphs"
+    ],
+    "reasons": {
+      "tests/test_options.py::test_option_help_preserve_paragraphs": "Assertio..."
+    },
+    "test_files": [
+      "test_options.py"
+    ],
+    "baseline_failures": [
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+    ]
+  },
+  {
+    "task_id": "click-comparison-flip-56e856",
+    "operator": "comparison_flip",
+    "source_file": "src/click/shell_completion.py",
+    "source_line": 39,
+    "function": "shell_complete",
+    "original_line": "if comp_cls is None:",
+    "mutated_line": "if comp_cls is not None:",
+    "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+    "difficulty": "easy",
+    "fail_to_pass": [
+      "tests/test_shell_completion.py::test_context_settings",
+      "tests/test_shell_completion.py::test_full_complete[bash-env0-plain,a\\nplain,b\\n]",
+      "tests/test_shell_completion.py::test_full_complete[bash-env1-plain,b\\n]",
+      "tests/test_shell_completion.py::test_full_complete[fish-env4-plain,a\\nplain,b\\tbee\\n]",
+      "tests/test_shell_completion.py::test_full_complete[fish-env5-plain,b\\tbee\\n]",
+      "tests/test_shell_completion.py::test_full_complete[zsh-env2-plain\\na\\n_\\nplain\\nb\\nbee\\n]",
+      "tests/test_shell_completion.py::test_full_complete[zsh-env3-plain\\nb\\nbee\\n]",
+      "tests/test_shell_completion.py::test_full_source[bash]",
+      "tests/test_shell_completion.py::test_full_source[fish]",
+      "tests/test_shell_completion.py::test_full_source[zsh]"
+    ],
+    "reasons": {
+      "tests/test_shell_completion.py::test_context_settings": "AssertionError...",
+      "tests/test_shell_completion.py::test_full_complete[bash-env0-plain,a\\nplain,b\\n]": "",
+      "tests/test_shell_completion.py::test_full_complete[bash-env1-plain,b\\n]": "",
+      "tests/test_shell_completion.py::test_full_complete[fish-env4-plain,a\\nplain,b\\tbee\\n]": "",
+      "tests/test_shell_completion.py::test_full_complete[fish-env5-plain,b\\tbee\\n]": "",
+      "tests/test_shell_completion.py::test_full_complete[zsh-env2-plain\\na\\n_\\nplain\\nb\\nbee\\n]": "",
+      "tests/test_shell_completion.py::test_full_complete[zsh-env3-plain\\nb\\nbee\\n]": "",
+      "tests/test_shell_completion.py::test_full_source[bash]": "AssertionErro...",
+      "tests/test_shell_completion.py::test_full_source[fish]": "AssertionErro...",
+      "tests/test_shell_completion.py::test_full_source[zsh]": "AssertionError..."
+    },
+    "test_files": [
+      "test_shell_completion.py"
+    ],
+    "baseline_failures": [
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+    ]
+  },
+  {
+    "task_id": "click-comparison-flip-1487a2",
+    "operator": "comparison_flip",
+    "source_file": "src/click/core.py",
+    "source_line": 2963,
+    "function": "consume_value",
+    "original_line": "source in {None, ParameterSource.DEFAULT}",
+    "mutated_line": "source not in {None, ParameterSource.DEFAULT}",
+    "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+    "difficulty": "easy",
+    "fail_to_pass": [
+      "tests/test_options.py::test_callback_validates_prompt",
+      "tests/test_termui.py::test_choices_list_in_prompt",
+      "tests/test_termui.py::test_confirmation_prompt[Confirm Password-password\\npassword\\n-None-password]",
+      "tests/test_termui.py::test_confirmation_prompt[True-password\\npassword-None-password]",
+      "tests/test_termui.py::test_file_prompt_default_format[file_kwargs0]",
+      "tests/test_termui.py::test_file_prompt_default_format[file_kwargs1]",
+      "tests/test_termui.py::test_file_prompt_default_format[file_kwargs2]",
+      "tests/test_termui.py::test_prompt_required_with_required[False-True-None-prompt]",
+      "tests/test_termui.py::test_prompt_required_with_required[True-False-None-prompt]",
+      "tests/test_testing.py::test_echo_stdin_prompts",
+      "tests/test_testing.py::test_prompts",
+      "tests/test_utils.py::test_confirm_repeat"
+    ],
+    "reasons": {
+      "tests/test_options.py::test_callback_validates_prompt": "AssertionError...",
+      "tests/test_termui.py::test_choices_list_in_prompt": "AssertionError: as...",
+      "tests/test_termui.py::test_confirmation_prompt[Confirm Password-password\\npassword\\n-None-password]": "",
+      "tests/test_termui.py::test_confirmation_prompt[True-password\\npassword-None-password]": "",
+      "tests/test_termui.py::test_file_prompt_default_format[file_kwargs0]": "...",
+      "tests/test_termui.py::test_file_prompt_default_format[file_kwargs1]": "...",
+      "tests/test_termui.py::test_file_prompt_default_format[file_kwargs2]": "...",
+      "tests/test_termui.py::test_prompt_required_with_required[False-True-None-prompt]": "",
+      "tests/test_termui.py::test_prompt_required_with_required[True-False-None-prompt]": "",
+      "tests/test_testing.py::test_echo_stdin_prompts": "AssertionError: asser...",
+      "tests/test_testing.py::test_prompts": "AssertionError: assert 'foo=None...",
+      "tests/test_utils.py::test_confirm_repeat": "AssertionError: assert '' =..."
+    },
+    "test_files": [
+      "test_options.py",
+      "test_termui.py",
+      "test_testing.py",
+      "test_utils.py"
+    ],
+    "baseline_failures": [
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+    ]
+  },
+  {
+    "task_id": "click-boolean-operator-swap-caef92",
+    "operator": "boolean_operator_swap",
+    "source_file": "src/click/core.py",
+    "source_line": 2814,
+    "function": "get_help_record",
+    "original_line": "elif self.is_bool_flag and self.secondary_opts:",
+    "mutated_line": "elif self.is_bool_flag or self.secondary_opts:",
+    "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+    "difficulty": "medium",
+    "fail_to_pass": [
+      "tests/test_context.py::test_propagate_show_default_setting",
+      "tests/test_formatting.py::test_global_show_default",
+      "tests/test_options.py::test_hide_false_default_boolean_flag_value[False]",
+      "tests/test_options.py::test_show_true_default_boolean_flag_value"
+    ],
+    "reasons": {
+      "tests/test_context.py::test_propagate_show_default_setting": "Assertion...",
+      "tests/test_formatting.py::test_global_show_default": "AssertionError: a...",
+      "tests/test_options.py::test_hide_false_default_boolean_flag_value[False]": "",
+      "tests/test_options.py::test_show_true_default_boolean_flag_value": "Ass..."
+    },
+    "test_files": [
+      "test_context.py",
+      "test_formatting.py",
+      "test_options.py"
+    ],
+    "baseline_failures": [
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+    ]
+  },
+  {
+    "task_id": "click-boolean-operator-swap-29139e",
+    "operator": "boolean_operator_swap",
+    "source_file": "src/click/shell_completion.py",
+    "source_line": 499,
+    "function": "_is_incomplete_option",
+    "original_line": "return last_option is not None and last_option in param.opts",
+    "mutated_line": "return last_option is not None or last_option in param.opts",
+    "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+    "difficulty": "medium",
+    "fail_to_pass": [
+      "tests/test_shell_completion.py::test_double_dash",
+      "tests/test_shell_completion.py::test_hidden"
+    ],
+    "reasons": {
+      "tests/test_shell_completion.py::test_double_dash": "AssertionError: ass...",
+      "tests/test_shell_completion.py::test_hidden": "AssertionError: assert [..."
+    },
+    "test_files": [
+      "test_shell_completion.py"
+    ],
+    "baseline_failures": [
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+    ]
+  },
+  {
+    "task_id": "click-boolean-operator-swap-457bef",
+    "operator": "boolean_operator_swap",
+    "source_file": "src/click/types.py",
+    "source_line": 896,
+    "function": "convert",
+    "original_line": "if not self.dir_okay and stat.S_ISDIR(st.st_mode):",
+    "mutated_line": "if not self.dir_okay or stat.S_ISDIR(st.st_mode):",
+    "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+    "difficulty": "hard",
+    "fail_to_pass": [
+      "tests/test_basic.py::test_path_option"
+    ],
+    "reasons": {
+      "tests/test_basic.py::test_path_option": "assert not SystemExit(2)"
+    },
+    "test_files": [
+      "test_basic.py"
+    ],
+    "baseline_failures": [
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+    ]
+  },
+  {
+    "task_id": "click-off-by-one-c3d611",
+    "operator": "off_by_one",
+    "source_file": "src/click/utils.py",
+    "source_line": 75,
+    "function": "make_default_short_help",
+    "original_line": "last_index = len(words) - 1",
+    "mutated_line": "last_index = len(words) + 1",
+    "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+    "difficulty": "medium",
+    "fail_to_pass": [
+      "tests/test_utils.py::test_make_default_short_help[-equal length, no dot]",
+      "tests/test_utils.py::test_make_default_short_help[no-wrap mark-equal length, no dot]"
+    ],
+    "reasons": {
+      "tests/test_utils.py::test_make_default_short_help[-equal length, no dot]": "",
+      "tests/test_utils.py::test_make_default_short_help[no-wrap mark-equal length, no dot]": ""
+    },
+    "test_files": [
+      "test_utils.py"
+    ],
+    "baseline_failures": [
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+    ]
+  },
+  {
+    "task_id": "click-off-by-one-c238d4",
+    "operator": "off_by_one",
+    "source_file": "src/click/formatting.py",
+    "source_line": 161,
+    "function": "write_usage",
+    "original_line": "if text_width >= (term_len(usage_prefix) + 20):",
+    "mutated_line": "if text_width >= (term_len(usage_prefix) - 20):",
+    "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+    "difficulty": "hard",
+    "fail_to_pass": [
+      "tests/test_formatting.py::test_wrapping_long_command_name"
+    ],
+    "reasons": {
+      "tests/test_formatting.py::test_wrapping_long_command_name": "AssertionE..."
+    },
+    "test_files": [
+      "test_formatting.py"
+    ],
+    "baseline_failures": [
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+    ]
+  },
+  {
+    "task_id": "click-return-bool-flip-e60f4c",
+    "operator": "return_bool_flip",
+    "source_file": "src/click/types.py",
+    "source_line": 609,
+    "function": "convert",
+    "original_line": "return False",
+    "mutated_line": "return True",
+    "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+    "difficulty": "easy",
+    "fail_to_pass": [
+      "tests/test_basic.py::test_boolean_conversion[0-False]",
+      "tests/test_basic.py::test_boolean_conversion[f-False]",
+      "tests/test_basic.py::test_boolean_conversion[false-False]",
+      "tests/test_basic.py::test_boolean_conversion[n-False]",
+      "tests/test_basic.py::test_boolean_conversion[no-False]",
+      "tests/test_basic.py::test_boolean_conversion[off-False]"
+    ],
+    "reasons": {
+      "tests/test_basic.py::test_boolean_conversion[0-False]": "AssertionError...",
+      "tests/test_basic.py::test_boolean_conversion[f-False]": "AssertionError...",
+      "tests/test_basic.py::test_boolean_conversion[false-False]": "AssertionE...",
+      "tests/test_basic.py::test_boolean_conversion[n-False]": "AssertionError...",
+      "tests/test_basic.py::test_boolean_conversion[no-False]": "AssertionErro...",
+      "tests/test_basic.py::test_boolean_conversion[off-False]": "AssertionErr..."
+    },
+    "test_files": [
+      "test_basic.py"
+    ],
+    "baseline_failures": [
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+      "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+    ]
+  }
+]

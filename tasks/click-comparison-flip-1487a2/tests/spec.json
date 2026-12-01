@@ -1,0 +1,62 @@
+{
+  "task_id": "click-comparison-flip-1487a2",
+  "operator": "comparison_flip",
+  "source_file": "src/click/core.py",
+  "source_line": 2963,
+  "function": "consume_value",
+  "original_line": "source in {None, ParameterSource.DEFAULT}",
+  "mutated_line": "source not in {None, ParameterSource.DEFAULT}",
+  "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "difficulty": "easy",
+  "fail_to_pass": [
+    "tests/test_options.py::test_callback_validates_prompt",
+    "tests/test_termui.py::test_choices_list_in_prompt",
+    "tests/test_termui.py::test_confirmation_prompt[Confirm Password-password\\npassword\\n-None-password]",
+    "tests/test_termui.py::test_confirmation_prompt[True-password\\npassword-None-password]",
+    "tests/test_termui.py::test_file_prompt_default_format[file_kwargs0]",
+    "tests/test_termui.py::test_file_prompt_default_format[file_kwargs1]",
+    "tests/test_termui.py::test_file_prompt_default_format[file_kwargs2]",
+    "tests/test_termui.py::test_prompt_required_with_required[False-True-None-prompt]",
+    "tests/test_termui.py::test_prompt_required_with_required[True-False-None-prompt]",
+    "tests/test_testing.py::test_echo_stdin_prompts",
+    "tests/test_testing.py::test_prompts",
+    "tests/test_utils.py::test_confirm_repeat"
+  ],
+  "reasons": {
+    "tests/test_options.py::test_callback_validates_prompt": "AssertionError...",
+    "tests/test_termui.py::test_choices_list_in_prompt": "AssertionError: as...",
+    "tests/test_termui.py::test_confirmation_prompt[Confirm Password-password\\npassword\\n-None-password]": "",
+    "tests/test_termui.py::test_confirmation_prompt[True-password\\npassword-None-password]": "",
+    "tests/test_termui.py::test_file_prompt_default_format[file_kwargs0]": "...",
+    "tests/test_termui.py::test_file_prompt_default_format[file_kwargs1]": "...",
+    "tests/test_termui.py::test_file_prompt_default_format[file_kwargs2]": "...",
+    "tests/test_termui.py::test_prompt_required_with_required[False-True-None-prompt]": "",
+    "tests/test_termui.py::test_prompt_required_with_required[True-False-None-prompt]": "",
+    "tests/test_testing.py::test_echo_stdin_prompts": "AssertionError: asser...",
+    "tests/test_testing.py::test_prompts": "AssertionError: assert 'foo=None...",
+    "tests/test_utils.py::test_confirm_repeat": "AssertionError: assert '' =..."
+  },
+  "test_files": [
+    "test_options.py",
+    "test_termui.py",
+    "test_testing.py",
+    "test_utils.py"
+  ],
+  "baseline_failures": [
+    "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+  ]
+}

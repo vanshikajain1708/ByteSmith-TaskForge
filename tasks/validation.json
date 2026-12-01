@@ -1,0 +1,72 @@
+[
+  {
+    "task_id": "click-boolean-operator-swap-29139e",
+    "baseline_pass": true,
+    "bug_fails": true,
+    "fix_passes": true,
+    "valid": true
+  },
+  {
+    "task_id": "click-boolean-operator-swap-457bef",
+    "baseline_pass": true,
+    "bug_fails": true,
+    "fix_passes": true,
+    "valid": true
+  },
+  {
+    "task_id": "click-boolean-operator-swap-caef92",
+    "baseline_pass": true,
+    "bug_fails": true,
+    "fix_passes": true,
+    "valid": true
+  },
+  {
+    "task_id": "click-comparison-flip-1487a2",
+    "baseline_pass": true,
+    "bug_fails": true,
+    "fix_passes": true,
+    "valid": true
+  },
+  {
+    "task_id": "click-comparison-flip-56e856",
+    "baseline_pass": true,
+    "bug_fails": true,
+    "fix_passes": true,
+    "valid": true
+  },
+  {
+    "task_id": "click-comparison-flip-f96f8e",
+    "baseline_pass": true,
+    "bug_fails": true,
+    "fix_passes": true,
+    "valid": true
+  },
+  {
+    "task_id": "click-off-by-one-c238d4",
+    "baseline_pass": true,
+    "bug_fails": true,
+    "fix_passes": true,
+    "valid": true
+  },
+  {
+    "task_id": "click-off-by-one-c3d611",
+    "baseline_pass": true,
+    "bug_fails": true,
+    "fix_passes": true,
+    "valid": true
+  },
+  {
+    "task_id": "click-off-by-one-e6d455",
+    "baseline_pass": true,
+    "bug_fails": true,
+    "fix_passes": true,
+    "valid": true
+  },
+  {
+    "task_id": "click-return-bool-flip-e60f4c",
+    "baseline_pass": true,
+    "bug_fails": true,
+    "fix_passes": true,
+    "valid": true
+  }
+]

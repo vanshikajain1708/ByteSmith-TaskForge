@@ -1,0 +1,29 @@
+schema_version = "1.0"
+
+[task]
+name = "bytesmith/click-off-by-one-c238d4"
+description = "Fix a one-line regression (off_by_one) in pallets/click"
+
+[metadata]
+author_name = "ByteSmith"
+difficulty = "hard"
+category = "debugging"
+tags = ["python", "click", "debugging", "off_by_one"]
+operator = "off_by_one"
+source_file = "src/click/formatting.py"
+source_line = 161
+base_repo = "https://github.com/pallets/click.git"
+base_tag = "8.1.8"
+base_commit = "934813e4d421071a1b3db3973c02fe2721359a6e"
+
+[verifier]
+timeout_sec = 600.0
+
+[agent]
+timeout_sec = 1200.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240

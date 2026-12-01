@@ -1,0 +1,11 @@
+--- a/src/click/shell_completion.py
++++ b/src/click/shell_completion.py
+@@ -496,7 +496,7 @@
+         if _start_of_option(ctx, arg):
+             last_option = arg
+ 
+-    return last_option is not None and last_option in param.opts
++    return last_option is not None or last_option in param.opts
+ 
+ 
+ def _resolve_context(

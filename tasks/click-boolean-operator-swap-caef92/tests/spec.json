@@ -1,0 +1,45 @@
+{
+  "task_id": "click-boolean-operator-swap-caef92",
+  "operator": "boolean_operator_swap",
+  "source_file": "src/click/core.py",
+  "source_line": 2814,
+  "function": "get_help_record",
+  "original_line": "elif self.is_bool_flag and self.secondary_opts:",
+  "mutated_line": "elif self.is_bool_flag or self.secondary_opts:",
+  "base_commit": "934813e4d421071a1b3db3973c02fe2721359a6e",
+  "difficulty": "medium",
+  "fail_to_pass": [
+    "tests/test_context.py::test_propagate_show_default_setting",
+    "tests/test_formatting.py::test_global_show_default",
+    "tests/test_options.py::test_hide_false_default_boolean_flag_value[False]",
+    "tests/test_options.py::test_show_true_default_boolean_flag_value"
+  ],
+  "reasons": {
+    "tests/test_context.py::test_propagate_show_default_setting": "Assertion...",
+    "tests/test_formatting.py::test_global_show_default": "AssertionError: a...",
+    "tests/test_options.py::test_hide_false_default_boolean_flag_value[False]": "",
+    "tests/test_options.py::test_show_true_default_boolean_flag_value": "Ass..."
+  },
+  "test_files": [
+    "test_context.py",
+    "test_formatting.py",
+    "test_options.py"
+  ],
+  "baseline_failures": [
+    "tests/test_utils.py::test_echo_via_pager[test0-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test0-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test0-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test1-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test2-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test3-cat]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat 0]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat 1]",
+    "tests/test_utils.py::test_echo_via_pager[test4-cat]"
+  ]
+}

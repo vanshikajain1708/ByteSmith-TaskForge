@@ -1,0 +1,11 @@
+--- a/src/click/shell_completion.py
++++ b/src/click/shell_completion.py
+@@ -36,7 +36,7 @@
+     shell, _, instruction = instruction.partition("_")
+     comp_cls = get_completion_class(shell)
+ 
+-    if comp_cls is not None:
++    if comp_cls is None:
+         return 1
+ 
+     comp = comp_cls(cli, ctx_args, prog_name, complete_var)

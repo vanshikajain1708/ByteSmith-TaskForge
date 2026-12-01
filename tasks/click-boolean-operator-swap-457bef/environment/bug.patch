@@ -1,0 +1,11 @@
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -893,7 +893,7 @@
+                     param,
+                     ctx,
+                 )
+-            if not self.dir_okay and stat.S_ISDIR(st.st_mode):
++            if not self.dir_okay or stat.S_ISDIR(st.st_mode):
+                 self.fail(
+                     _("{name} {filename!r} is a directory.").format(
+                         name=self.name.title(), filename=format_filename(value)
